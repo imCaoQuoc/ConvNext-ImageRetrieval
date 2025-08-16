@@ -1,0 +1,21 @@
+# Core dependencies
+torch>=1.13.0
+torchvision>=0.14.0
+numpy>=1.24.0
+Pillow>=9.4.0
+
+# ConvNext model dependencies
+timm>=0.6.12
+
+# Image retrieval and indexing
+faiss-cpu>=1.7.3
+
+# UI dependencies
+streamlit>=1.18.0
+streamlit-cropper>=0.2.1
+
+# Additional utilities
+opencv-python>=4.7.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+tqdm>=4.64.0
